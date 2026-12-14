@@ -6,6 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Sites checked](https://img.shields.io/badge/sites-50%2B-blue)](#sites-checked)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ashiquranik)
 
 > Paste a username, `@handle`, full profile URL, or even an email (the part before `@` is scanned).
 > Footprint Finder checks that handle across developer, social, professional, creator, gaming, blog, design
@@ -156,6 +157,12 @@ detection method (please say which check type you verified and how).
 ```bash
 python -m pytest tests/ -q   # or: python tests/test_scanner.py with your runner
 ```
+
+## Support
+
+If this tool helped you audit your footprint, you can support its development:
+
+<a href="https://buymeacoffee.com/ashiquranik" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="48" width="180"></a>
 
 ## License
 
