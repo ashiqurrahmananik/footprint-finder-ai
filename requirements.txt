@@ -1,0 +1,4 @@
+# Core scanner/CLI uses only the Python standard library.
+# These are only needed for the web UI and the share-card image:
+streamlit>=1.50
+Pillow>=10.0

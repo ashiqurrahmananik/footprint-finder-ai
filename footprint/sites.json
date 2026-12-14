@@ -1,0 +1,63 @@
+{
+  "sites": [
+    {"name": "GitHub", "category": "developer", "sensitivity": "medium", "url": "https://github.com/{username}", "check": "status"},
+    {"name": "GitLab", "category": "developer", "sensitivity": "medium", "url": "https://gitlab.com/{username}", "check": "status"},
+    {"name": "Bitbucket", "category": "developer", "sensitivity": "medium", "url": "https://bitbucket.org/{username}", "check": "status"},
+    {"name": "Hacker News", "category": "developer", "sensitivity": "low", "url": "https://news.ycombinator.com/user?id={username}", "check": "message", "markers": ["no such user"]},
+    {"name": "Dev.to", "category": "developer", "sensitivity": "low", "url": "https://dev.to/{username}", "check": "status"},
+    {"name": "Hashnode", "category": "blog", "sensitivity": "low", "url": "https://{username}.hashnode.dev", "check": "status"},
+    {"name": "LeetCode", "category": "developer", "sensitivity": "low", "url": "https://leetcode.com/{username}", "check": "status"},
+    {"name": "Codeforces", "category": "developer", "sensitivity": "low", "url": "https://codeforces.com/profile/{username}", "check": "message", "markers": ["not found", "no such"]},
+    {"name": "Kaggle", "category": "developer", "sensitivity": "low", "url": "https://www.kaggle.com/{username}", "check": "status"},
+    {"name": "Replit", "category": "developer", "sensitivity": "low", "url": "https://replit.com/{username}", "check": "status"},
+    {"name": "CodePen", "category": "developer", "sensitivity": "low", "url": "https://codepen.io/{username}", "check": "status"},
+
+    {"name": "X (Twitter)", "category": "social", "sensitivity": "high", "url": "https://x.com/{username}", "check": "message", "markers": ["this account doesn", "account doesn't exist", "doesn’t exist"]},
+    {"name": "Instagram", "category": "social", "sensitivity": "high", "url": "https://www.instagram.com/{username}", "check": "message", "markers": ["sorry, this page isn't available", "page isn't available", "this page isn't available"]},
+    {"name": "TikTok", "category": "social", "sensitivity": "high", "url": "https://www.tiktok.com/@{username}", "check": "message", "markers": ["couldn't find this account", "can’t find this account", "couldnt find this account", "this account couldn't be found"]},
+    {"name": "Reddit", "category": "social", "sensitivity": "high", "url": "https://www.reddit.com/user/{username}", "check": "message", "markers": ["nobody on reddit goes by that name", "sorry, nobody"]},
+    {"name": "Threads", "category": "social", "sensitivity": "high", "url": "https://www.threads.net/@{username}", "check": "message", "markers": ["page isn't available", "sorry, this page"]},
+    {"name": "Facebook", "category": "social", "sensitivity": "high", "url": "https://www.facebook.com/{username}", "check": "message", "markers": ["content isn't available right now", "this page isn't available"]},
+    {"name": "Pinterest", "category": "social", "sensitivity": "medium", "url": "https://www.pinterest.com/{username}", "check": "status"},
+    {"name": "Snapchat", "category": "social", "sensitivity": "high", "url": "https://www.snapchat.com/add/{username}", "check": "status"},
+    {"name": "Mastodon", "category": "social", "sensitivity": "medium", "url": "https://mastodon.social/@{username}", "check": "status"},
+    {"name": "Bluesky", "category": "social", "sensitivity": "medium", "url": "https://bsky.app/profile/{username}.bsky.social", "check": "status"},
+
+    {"name": "LinkedIn", "category": "professional", "sensitivity": "high", "url": "https://www.linkedin.com/in/{username}", "check": "status"},
+    {"name": "Wellfound", "category": "professional", "sensitivity": "medium", "url": "https://wellfound.com/u/{username}", "check": "status"},
+    {"name": "Product Hunt", "category": "professional", "sensitivity": "medium", "url": "https://www.producthunt.com/@{username}", "check": "status"},
+    {"name": "About.me", "category": "professional", "sensitivity": "medium", "url": "https://about.me/{username}", "check": "status"},
+    {"name": "Linktree", "category": "professional", "sensitivity": "medium", "url": "https://linktr.ee/{username}", "check": "status"},
+    {"name": "Contra", "category": "professional", "sensitivity": "medium", "url": "https://contra.com/{username}", "check": "status"},
+
+    {"name": "YouTube", "category": "creator", "sensitivity": "high", "url": "https://www.youtube.com/@{username}", "check": "message", "markers": ["this page isn't available", "404 not found"]},
+    {"name": "Twitch", "category": "creator", "sensitivity": "medium", "url": "https://www.twitch.tv/{username}", "check": "status"},
+    {"name": "Vimeo", "category": "creator", "sensitivity": "low", "url": "https://vimeo.com/{username}", "check": "status"},
+    {"name": "Kick", "category": "creator", "sensitivity": "medium", "url": "https://kick.com/{username}", "check": "status"},
+
+    {"name": "Steam", "category": "gaming", "sensitivity": "medium", "url": "https://steamcommunity.com/id/{username}", "check": "message", "markers": ["the specified profile could not be found"]},
+    {"name": "Chess.com", "category": "gaming", "sensitivity": "low", "url": "https://www.chess.com/member/{username}", "check": "status"},
+    {"name": "Lichess", "category": "gaming", "sensitivity": "low", "url": "https://lichess.org/@/{username}", "check": "status"},
+
+    {"name": "Medium", "category": "blog", "sensitivity": "medium", "url": "https://medium.com/@{username}", "check": "status"},
+    {"name": "Tumblr", "category": "blog", "sensitivity": "medium", "url": "https://{username}.tumblr.com", "check": "status"},
+    {"name": "WordPress", "category": "blog", "sensitivity": "low", "url": "https://{username}.wordpress.com", "check": "status"},
+    {"name": "Blogger", "category": "blog", "sensitivity": "low", "url": "https://{username}.blogspot.com", "check": "status"},
+    {"name": "GitBook", "category": "blog", "sensitivity": "low", "url": "https://{username}.gitbook.io", "check": "status"},
+    {"name": "Substack", "category": "blog", "sensitivity": "medium", "url": "https://{username}.substack.com", "check": "status"},
+
+    {"name": "Behance", "category": "design", "sensitivity": "medium", "url": "https://www.behance.net/{username}", "check": "status"},
+    {"name": "Dribbble", "category": "design", "sensitivity": "medium", "url": "https://dribbble.com/{username}", "check": "status"},
+
+    {"name": "SoundCloud", "category": "music", "sensitivity": "medium", "url": "https://soundcloud.com/{username}", "check": "status"},
+    {"name": "Bandcamp", "category": "music", "sensitivity": "low", "url": "https://{username}.bandcamp.com", "check": "status"},
+
+    {"name": "Patreon", "category": "community", "sensitivity": "medium", "url": "https://www.patreon.com/{username}", "check": "status"},
+    {"name": "Ko-fi", "category": "community", "sensitivity": "medium", "url": "https://ko-fi.com/{username}", "check": "status"},
+    {"name": "Buy Me a Coffee", "category": "community", "sensitivity": "medium", "url": "https://buymeacoffee.com/{username}", "check": "status"},
+    {"name": "Fiverr", "category": "community", "sensitivity": "medium", "url": "https://www.fiverr.com/{username}", "check": "status"},
+    {"name": "Letterboxd", "category": "community", "sensitivity": "low", "url": "https://letterboxd.com/{username}", "check": "status"},
+    {"name": "Wikipedia", "category": "community", "sensitivity": "low", "url": "https://en.wikipedia.org/wiki/User:{username}", "check": "status"},
+    {"name": "Archive.org", "category": "community", "sensitivity": "low", "url": "https://archive.org/details/@{username}", "check": "status"}
+  ]
+}
